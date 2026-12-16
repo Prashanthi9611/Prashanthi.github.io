@@ -3,7 +3,7 @@
 Personal portfolio website for **Prashanthi**, a 3rd-semester B.Tech Computer Science and Engineering (IoT) student at REVA University (expected graduation: 2029), published via GitHub Pages.
 
 ## Live Site & Repository
-* **Live Portfolio:** [https://prashanthi9611.github.io/](https://prashanthi9611.github.io/)
+* **Live Portfolio:** [file:///Users/prashanthi/Desktop/index.html)
 * **GitHub Profile:** [https://github.com/Prashanthi9611](https://github.com/Prashanthi9611)
 
 ## Featured Projects & Repositories
