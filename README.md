@@ -8,7 +8,7 @@ Personal portfolio website for **Prashanthi**, a 3rd-semester B.Tech Computer Sc
 
 ## Featured Projects & Repositories
 * **Simple Line Editor in C:** [https://github.com/Prashanthi9611/Simple-Line-Editor](https://github.com/Prashanthi9611/Simple-Line-Editor) — C-based line editor supporting operations such as insert, delete, display, save, load, search, find and replace, undo, and line/word count.
-* **HackerRank Solutions:** [https://github.com/Prashanthi9611/hackerrank-solutions](https://github.com/Prashanthi9611/hackerrank-solutions) — Repository for organising algorithmic and coding practice solutions from HackerRank.
+* **HackerRank Solutions:** [https://github.com/Prashanthi9611/hackerrank-solutions]https://github.com/Prashanthi9611/HackerRank-3rdSem-Portfolio.git — Repository for organising algorithmic and coding practice solutions from HackerRank.
 
 ## Skills & Interests
 * **Languages:** C, Java, Python
